@@ -1,0 +1,19 @@
+📌 Project Overview:-
+In an era of rapid misinformation, Detect-AI provides a robust solution for verifying the authenticity of news articles. This project utilizes a hybrid Deep Learning architecture—combining the feature extraction power of Convolutional Neural Networks (CNN) with the sequential memory of Long Short-Term Memory (LSTM) networks to identify patterns common in "Fake News."
+
+🚀 Key Features:-
+Hybrid Model: Uses 1D-Convolutional layers to find local word patterns and LSTM layers to understand long-term context.
+
+High Precision: Trained on a balanced dataset of 20,000+ articles achieving 90.9% accuracy.
+
+Real-time Analysis: Interactive Flask web interface for instant prediction.
+
+Apple Silicon Optimized: Specifically configured to run natively on Mac M-series (M1/M2/M3) chips using CPU-bound inference for stability.
+
+🛠 Tech Stack:-
+Category	Tools
+Language	Python 3.10
+Deep Learning	TensorFlow 2.15, Keras, CNN, LSTM
+NLP	NLTK (PorterStemmer), One-Hot Encoding
+Backend	Flask
+Frontend	HTML5, CSS3 (Tailwind-inspired), JavaScript (ES6)
