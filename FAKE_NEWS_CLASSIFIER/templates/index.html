@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Fake News Detector</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Detect-AI <span>Fake News Detector</span></h1>
+        <p>Paste the news article content below to verify its authenticity.</p>
+        
+        <div class="input-area">
+            <textarea id="newsInput" placeholder="Enter news article text here..."></textarea>
+            <button onclick="analyzeNews()" id="predictBtn">Analyze Article</button>
+        </div>
+
+        <div id="resultContainer" class="result-box hidden">
+            <h2 id="predictionText">--</h2>
+            <div class="progress-bar">
+                <div id="confidenceBar" class="progress"></div>
+            </div>
+            <p id="confidenceText">Confidence: 0%</p>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
